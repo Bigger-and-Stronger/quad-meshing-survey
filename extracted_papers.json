@@ -3643,6 +3643,30 @@
         "img_path": ".img/2014 TOG - Robust field-aligned global parametrization_Pasted image 20260219141244.png"
     },
     {
+        "filename": "2026 arXiv - LCQRemesh - Loop-Constrained Quad Remeshing for Animation.md",
+        "properties": {
+            "bibtex": "@misc{fokin2026lcqremeshloopconstrainedquadremeshing,\n      title={LCQRemesh: Loop-Constrained Quad Remeshing for Animation}, \n      author={Egor Fokin and Arya Faghihy and Hou In Ivan Tam and Manolis Savva},\n      year={2026},\n      eprint={2612.14255},\n      archivePrefix={arXiv},\n      primaryClass={cs.GR},\n      url={https://arxiv.org/abs/2612.14255}, \n}",
+            "code": "https://github.com/3dlg-hcvc/lcqremesh",
+            "data": "",
+            "project": "https://3dlg-hcvc.github.io/lcqremesh/",
+            "slide": "",
+            "supplemental": "",
+            "tags": [
+                "quadrangulate"
+            ],
+            "teaser": "Pasted image 20261210152352.png"
+        },
+        "bibtex_parsed": {
+            "title": "LCQRemesh: Loop-Constrained Quad Remeshing for Animation",
+            "author": "Egor Fokin and Arya Faghihy and Hou In Ivan Tam and Manolis Savva",
+            "venue": "",
+            "doi_url": "https://arxiv.org/abs/2612.14255",
+            "year": "2026",
+            "month": ""
+        },
+        "img_path": ".img/2026 arXiv - LCQRemesh - Loop-Constrained Quad Remeshing for Animation_Pasted image 20261210152352.png"
+    },
+    {
         "filename": "2026 TOG - Efficient and Robust Seamless Parametrization.md",
         "properties": {
             "bibtex": "@article{10.1145/3842536,\nauthor = {Capouellez, Ryan and Aikyn, Alisher and Zorin, Denis},\ntitle = {Efficient and Robust Seamless Parametrization},\nyear = {2026},\nissue_date = {December 2026},\npublisher = {Association for Computing Machinery},\naddress = {New York, NY, USA},\nvolume = {45},\nnumber = {6},\nissn = {0730-0301},\nurl = {https://doi.org/10.1145/3842536},\ndoi = {10.1145/3842536},\nabstract = {Seamless surface parametrizations support many important geometry processing tasks, including quad meshing, texture mapping, and patch-based surface representations. Recent intrinsic approaches based on Penner coordinates provide a robust mechanism for constructing feasible, seamless parametrizations with prescribed topological structure, determined by a guiding field on a surface and detected feature lines, overcoming many robustness limitations of previous methods. However, these methods rely on highly accurate nonlinear solves, which present a significant obstacle to scalability on large, densely sampled meshes. We address this challenge by observing that Penner-coordinate methods are primarily needed to establish an initial feasible solution whose structure depends on overall guiding field topology and surface topology rather than fine geometric detail, and that high-precision optimization is unnecessary for achieving high-quality results at full resolution, as long as the coarse initial solution can be transferred to the fine levels, while maintaining constraints. We propose a three-scale pipeline that combines an efficient hierarchical approach with robust Penner-coordinate methods. Our method computes guiding fields and holonomy on a medium-resolution mesh, solves the Penner-coordinate feasibility problem efficiently on a coarse mesh that permits connectivity changes, and transfers the resulting structure to the original fine mesh, where only a final, scalable optimization and quantization are performed. Experiments on large benchmark and real-world models demonstrate substantial speedups with no change in robustness in the processing of meshes with millions of triangles.},\njournal = {ACM Trans. Graph.},\nmonth = nov,\narticleno = {251},\nnumpages = {21},\nkeywords = {parametrization, seamless, cross-field, multiscale, hierarchical, discrete metrics, intrinsic triangulation, penner coordinates, quadrangulation}\n}",
