@@ -2526,32 +2526,6 @@
         "img_path": ".img/2026 CAD - Boundary constrained quadrilateral mesh generation via geometric flow-prioritized domain decomposition and optimal template configuration_Pasted image 20261211164629.png"
     },
     {
-        "filename": "2016 CGF - Tracing Field-Coherent Quad Layouts.md",
-        "properties": {
-            "bibtex": "@article{https://doi.org/10.1111/cgf.13045,\nauthor = {Pietroni, Nico and Puppo, Enrico and Marcias, Giorgio and Scopigno, Roberto and Cignoni, Paolo},\ntitle = {Tracing Field-Coherent Quad Layouts},\njournal = {Computer Graphics Forum},\nvolume = {35},\nnumber = {7},\npages = {485-496},\nkeywords = {Categories and Subject Descriptors (according to ACM CCS), I.3.3 Computer Graphics: Picture/Image Generation—Line and curve generation},\ndoi = {https://doi.org/10.1111/cgf.13045},\nurl = {https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13045},\neprint = {https://onlinelibrary.wiley.com/doi/pdf/10.1111/cgf.13045},\nabstract = {Abstract Given a cross field over a triangulated surface we present a practical and robust method to compute a field aligned coarse quad layout over the surface. The method works directly on a triangle mesh without requiring any parametrization and it is based on a new technique for tracing field-coherent geodesic paths directly on a triangle mesh, and on a new relaxed formulation of a binary LP problem, which allows us to extract both conforming quad layouts and coarser layouts containing t-junctions. Our method is easy to implement, very robust, and, being directly based on the input cross field, it is able to generate better aligned layouts, even with complicated fields containing many singularities. We show results on a number of datasets and comparisons with state-of-the-art methods.},\nyear = {2016}\n}",
-            "code": "",
-            "data": "",
-            "project": "",
-            "slide": "",
-            "supplemental": "",
-            "tags": [
-                "quadrangulate",
-                "layouts",
-                "directional"
-            ],
-            "teaser": "Pasted image 20260523152439.png"
-        },
-        "bibtex_parsed": {
-            "title": "Tracing Field-Coherent Quad Layouts",
-            "author": "Pietroni, Nico and Puppo, Enrico and Marcias, Giorgio and Scopigno, Roberto and Cignoni, Paolo",
-            "venue": "Computer Graphics Forum",
-            "doi_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13045",
-            "year": "2016",
-            "month": ""
-        },
-        "img_path": ".img/2016 CGF - Tracing Field-Coherent Quad Layouts_Pasted image 20260523152439.png"
-    },
-    {
         "filename": "2026 CMAME - Curve resampling based high-quality high-order unstructured quadrilateral mesh generation.md",
         "properties": {
             "bibtex": "@article{WENG2026119191,\ntitle = {Curve resampling based high-quality high-order unstructured quadrilateral mesh generation},\njournal = {Computer Methods in Applied Mechanics and Engineering},\nvolume = {461},\npages = {119191},\nyear = {2026},\nissn = {0045-7825},\ndoi = {https://doi.org/10.1016/j.cma.2026.119191},\nurl = {https://www.sciencedirect.com/science/article/pii/S0045782526004640},\nauthor = {Yongjia Weng and Lufeng Liu and Zhonggui Chen and Xuan Zhou and Juan Cao},\nkeywords = {High-order quadrilateral mesh, Curve reconstruction, High-quality mesh, Geometric error-bounded},\nabstract = {High-order quadrilateral meshes offer superior accuracy and computational efficiency in numerical simulations. However, existing methods struggle to simultaneously preserve boundary/interface features, ensure high quality, and achieve efficient generation, particularly for complex geometries where degenerate and inverted elements frequently occur. To address this issue, this paper proposes a high-quality high-order unstructured quadrilateral mesh generation method based on geometric error-bounded curve reconstruction, which employs an indirect approach to enforce interface consistency. By optimization-based curve reconstruction strategies, our method improves mesh quality while maintaining the validity of high-order elements. Compared to direct high-order mesh optimization techniques, our approach reduces the optimization problem to curve reconstruction problem, significantly lowering computational complexity and enhancing efficiency. Experimental results demonstrate that the proposed method efficiently generates high-quality high-order quadrilateral meshes while preserving boundary/interface geometric features, offering improved adaptability and numerical stability in complex geometries.}\n}",
@@ -3805,6 +3779,33 @@
             "month": "July"
         },
         "img_path": ".img/2019 TOG - Parametrization quantization with free boundaries for trimmed quad meshing_Pasted image 20260318214530.png"
+    },
+    {
+        "filename": "2016 CGF - Tracing Field-Coherent Quad Layouts.md",
+        "properties": {
+            "bibtex": "@article{https://doi.org/10.1111/cgf.13045,\nauthor = {Pietroni, Nico and Puppo, Enrico and Marcias, Giorgio and Scopigno, Roberto and Cignoni, Paolo},\ntitle = {Tracing Field-Coherent Quad Layouts},\njournal = {Computer Graphics Forum},\nvolume = {35},\nnumber = {7},\npages = {485-496},\nkeywords = {Categories and Subject Descriptors (according to ACM CCS), I.3.3 Computer Graphics: Picture/Image Generation—Line and curve generation},\ndoi = {https://doi.org/10.1111/cgf.13045},\nurl = {https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13045},\neprint = {https://onlinelibrary.wiley.com/doi/pdf/10.1111/cgf.13045},\nabstract = {Abstract Given a cross field over a triangulated surface we present a practical and robust method to compute a field aligned coarse quad layout over the surface. The method works directly on a triangle mesh without requiring any parametrization and it is based on a new technique for tracing field-coherent geodesic paths directly on a triangle mesh, and on a new relaxed formulation of a binary LP problem, which allows us to extract both conforming quad layouts and coarser layouts containing t-junctions. Our method is easy to implement, very robust, and, being directly based on the input cross field, it is able to generate better aligned layouts, even with complicated fields containing many singularities. We show results on a number of datasets and comparisons with state-of-the-art methods.},\nyear = {2016}\n}",
+            "code": "",
+            "data": "",
+            "project": "https://vcg.isti.cnr.it/publication/2016/PPMSC16/",
+            "slide": "",
+            "supplemental": "",
+            "tags": [
+                "quadrangulate",
+                "layouts",
+                "cross_field",
+                "directional"
+            ],
+            "teaser": "Pasted image 20261018231938.png"
+        },
+        "bibtex_parsed": {
+            "title": "Tracing Field-Coherent Quad Layouts",
+            "author": "Pietroni, Nico and Puppo, Enrico and Marcias, Giorgio and Scopigno, Roberto and Cignoni, Paolo",
+            "venue": "Computer Graphics Forum",
+            "doi_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13045",
+            "year": "2016",
+            "month": ""
+        },
+        "img_path": ".img/2016 CGF - Tracing Field-Coherent Quad Layouts_Pasted image 20261018231938.png"
     },
     {
         "filename": "2012 TOG - Dual loops meshing - quality quad layouts on manifolds.md",
